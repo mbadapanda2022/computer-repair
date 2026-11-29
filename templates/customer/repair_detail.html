@@ -4,7 +4,7 @@
 {% block extra_head %}
 <style>
     .repair-header {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
         border-radius: 16px;
         padding: 2rem;
         color: white;
@@ -90,7 +90,7 @@
         align-items: center;
         gap: 0.5rem;
     }
-    .detail-card .card-header .header-icon { color: #667eea; }
+    .detail-card .card-header .header-icon { color: #0f766e; }
     .detail-card .card-body { padding: 1.5rem; }
     .info-row {
         display: flex;
@@ -124,7 +124,7 @@
         font-weight: 600;
     }
     .amount-card.primary {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
         color: white;
         border: none;
     }
@@ -273,10 +273,10 @@
         border-left: 5px solid #ffc107;
     }
     .invoiced-banner {
-        background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
+        background: linear-gradient(135deg, #e6f4f1 0%, #ccfbf1 100%);
         border-radius: 12px;
         padding: 1.25rem;
-        border-left: 5px solid #17a2b8;
+        border-left: 5px solid #0d9488;
     }
 
     .parts-table thead th {
@@ -351,7 +351,7 @@
                         {{ repair.get_status_display }}
                     </span>
                     {% if repair.is_invoiced %}
-                        <span class="status-badge-large" style="background: rgba(23,162,184,0.35); border-color: rgba(23,162,184,0.6);">
+                        <span class="status-badge-large" style="background: rgba(13,148,136,0.35); border-color: rgba(13,148,136,0.6);">
                             <i class="bi bi-receipt me-2"></i>Invoiced
                         </span>
                     {% endif %}
@@ -712,14 +712,14 @@
         <div class="col-6 col-md-3">
             <div class="stat-card">
                 <div class="d-flex align-items-center gap-3">
-                    <div class="stat-icon" style="background: rgba(102,126,234,0.12); color: #667eea;">
+                    <div class="stat-icon" style="background: rgba(15,118,110,0.12); color: #0f766e;">
                         <i class="bi bi-currency-rupee"></i>
                     </div>
                     <div>
                         <div class="stat-label">
                             {% if repair.is_invoiced %}Invoiced{% else %}Final Amount{% endif %}
                         </div>
-                        <div class="stat-value" style="color: #667eea;">
+                        <div class="stat-value" style="color: #0f766e;">
                             ₹{{ repair.display_amount|rupee }}
                         </div>
                     </div>
@@ -755,12 +755,12 @@
         <div class="col-6 col-md-3">
             <div class="stat-card">
                 <div class="d-flex align-items-center gap-3">
-                    <div class="stat-icon" style="background: rgba(23,162,184,0.12); color: #17a2b8;">
+                    <div class="stat-icon" style="background: rgba(13,148,136,0.12); color: #0d9488;">
                         <i class="bi bi-calendar-check"></i>
                     </div>
                     <div>
                         <div class="stat-label">Items Used</div>
-                        <div class="stat-value" style="color: #17a2b8;">{{ parts|length }} + {{ services|length }}</div>
+                        <div class="stat-value" style="color: #0d9488;">{{ parts|length }} + {{ services|length }}</div>
                     </div>
                 </div>
             </div>
@@ -913,7 +913,7 @@
                     </div>
 
                     {% if repair.is_invoiced %}
-                        <div class="amount-card" style="background: #17a2b8; color: white; border: none; margin-bottom: 0.75rem;">
+                        <div class="amount-card" style="background: #0d9488; color: white; border: none; margin-bottom: 0.75rem;">
                             <div class="label" style="color: rgba(255,255,255,0.8);">
                                 <i class="bi bi-receipt me-1"></i>Invoiced Amount (incl. tax)
                             </div>
@@ -1015,7 +1015,7 @@
     <div class="detail-card mt-4">
         <div class="card-header d-flex justify-content-between align-items-center">
             <span>
-                <span class="header-icon" style="color: #667eea;"><i class="bi bi-list-ul"></i></span>
+                <span class="header-icon" style="color: #0f766e;"><i class="bi bi-list-ul"></i></span>
                 Parts Used
                 <span class="badge bg-secondary ms-2">{{ parts|length }}</span>
             </span>
@@ -1042,7 +1042,7 @@
                             </td>
                             <td class="text-center">{{ part.quantity }}</td>
                             <td class="text-end">₹{{ part.unit_price|rupee }}</td>
-                            <td class="text-end fw-bold" style="color: #667eea;">₹{{ part.line_total|rupee }}</td>
+                            <td class="text-end fw-bold" style="color: #0f766e;">₹{{ part.line_total|rupee }}</td>
                         </tr>
                         {% empty %}
                         <tr>
@@ -1084,7 +1084,7 @@
     <div class="detail-card mt-4">
         <div class="card-header d-flex justify-content-between align-items-center">
             <span>
-                <span class="header-icon" style="color: #17a2b8;"><i class="bi bi-wrench-adjustable"></i></span>
+                <span class="header-icon" style="color: #0d9488;"><i class="bi bi-wrench-adjustable"></i></span>
                 Services
                 <span class="badge bg-info text-dark ms-2">{{ services|length }}</span>
             </span>
@@ -1107,7 +1107,7 @@
                                     <small class="text-muted">{{ service.description }}</small>
                                 {% endif %}
                             </td>
-                            <td class="text-end fw-bold" style="color: #17a2b8;">₹{{ service.line_total|rupee }}</td>
+                            <td class="text-end fw-bold" style="color: #0d9488;">₹{{ service.line_total|rupee }}</td>
                         </tr>
                         {% endfor %}
                     </tbody>
@@ -1128,7 +1128,7 @@
     <div class="detail-card mt-4">
         <div class="card-header d-flex justify-content-between align-items-center">
             <span>
-                <span class="header-icon" style="color: #17a2b8;"><i class="bi bi-receipt"></i></span>
+                <span class="header-icon" style="color: #0d9488;"><i class="bi bi-receipt"></i></span>
                 Invoiced Items
                 <span class="badge bg-info text-dark ms-2">{{ invoice_items|length }}</span>
                 <small class="text-muted fw-normal ms-2" style="font-size:0.75rem;">

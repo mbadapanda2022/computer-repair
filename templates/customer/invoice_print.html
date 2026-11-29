@@ -61,7 +61,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-bottom: 2px solid #0d6efd;
+            border-bottom: 2px solid #0f766e;
             padding-bottom: 6px;
             margin-bottom: 10px;
         }
@@ -96,7 +96,7 @@
             text-align: center; 
             font-size: 13pt; 
             font-weight: 700; 
-            color: #0d6efd; 
+            color: #0f766e;
             margin-bottom: 8px;
             letter-spacing: 0.5px;
         }
@@ -149,8 +149,8 @@
            REPAIR CONTEXT SECTION (If linked to repair)
            ============================================================ */
         .repair-section {
-            background: #f0f7ff;
-            border-left: 3px solid #0d6efd;
+            background: #ecfdf5;
+            border-left: 3px solid #0f766e;
             padding: 8px 12px;
             margin: 6px 0 10px 0;
             border-radius: 4px;
@@ -158,7 +158,7 @@
         .repair-section .repair-title {
             font-weight: 600;
             font-size: 9pt;
-            color: #0d6efd;
+            color: #0f766e;
             margin-bottom: 4px;
         }
         .repair-section .repair-row {
@@ -184,9 +184,9 @@
         }
         .badge-print.pending { background: #fff3cd; color: #856404; border-color: #ffc107; }
         .badge-print.received { background: #e9ecef; color: #495057; border-color: #ced4da; }
-        .badge-print.diagnosis { background: #cce5ff; color: #004085; border-color: #b8daff; }
+        .badge-print.diagnosis { background: #e6f4f1; color: #115e59; border-color: #0f766e; }
         .badge-print.repairing { background: #fff3cd; color: #856404; border-color: #ffc107; }
-        .badge-print.ready { background: #cce5ff; color: #004085; border-color: #b8daff; }
+        .badge-print.ready { background: #e6f4f1; color: #115e59; border-color: #0f766e; }
         .badge-print.delivered { background: #d4edda; color: #155724; border-color: #28a745; }
         .badge-print.cancelled { background: #f8d7da; color: #721c24; border-color: #dc3545; }
         
@@ -216,16 +216,16 @@
         .table .fw-bold { font-weight: 700; }
         .table .total-row td {
             font-weight: 700;
-            border-top: 2px solid #0d6efd;
+            border-top: 2px solid #0f766e;
         }
         .table .grand-total td {
             font-weight: 700;
             font-size: 10pt;
             background: #e9ecef;
-            border-top: 2px solid #0d6efd;
+            border-top: 2px solid #0f766e;
         }
         .table .grand-total .amount {
-            color: #0d6efd;
+            color: #0f766e;
         }
         
         /* ============================================================
@@ -307,7 +307,7 @@
             margin: 0 4px; 
             font-weight: 500;
         }
-        .btn-primary { background: #0d6efd; color: #fff; }
+        .btn-primary { background: #0f766e; color: #fff; }
         .btn-secondary { background: #6c757d; color: #fff; }
         .btn-success { background: #28a745; color: #fff; }
         
@@ -541,12 +541,12 @@
             </tr>
             {% if invoice.advance_applied_total > 0 %}
             <tr class="total-row">
-                <td colspan="4" class="text-end fw-bold" style="color:#0d6efd;">Advance Applied</td>
-                <td colspan="{{ invoice.is_tax_invoice|yesno:'2,1' }}" class="text-end" style="color:#0d6efd;">₹{{ invoice.advance_applied_total|rupee }}</td>
+                <td colspan="4" class="text-end fw-bold" style="color:#0f766e;">Advance Applied</td>
+                <td colspan="{{ invoice.is_tax_invoice|yesno:'2,1' }}" class="text-end" style="color:#0f766e;">₹{{ invoice.advance_applied_total|rupee }}</td>
             </tr>
             {% endif %}
             {% if invoice.payment_discount_total > 0 or invoice.advance_applied_total > 0 %}
-            <tr class="total-row" style="background:#eef6ff;">
+            <tr class="total-row" style="background:#ecfdf5;">
                 <td colspan="4" class="text-end"><strong>Total Settled</strong> <span style="font-size:7.5pt;color:#555;">(Received + Advance + Waiver)</span></td>
                 <td colspan="{{ invoice.is_tax_invoice|yesno:'2,1' }}" class="text-end"><strong>₹{{ invoice.paid_amount|rupee }}</strong></td>
             </tr>

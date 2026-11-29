@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0a1f3c">
+    <meta name="theme-color" content="#0b252b">
     <meta name="robots" content="noindex">
     {% if logo_url %}
     <link rel="icon" type="image/png" href="{{ logo_url }}">
@@ -12,9 +12,6 @@
     <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.png' %}">
     {% endif %}
     <title>{% block title %}Customer Portal – {{ user.get_full_name|default:"My Company" }}{% endblock %}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css' %}">
     <link rel="stylesheet" href="{% static 'bootstrap-icons/bootstrap-icons.css' %}">
     <link rel="stylesheet" href="{% static 'css/custom.css' %}">
@@ -144,7 +141,7 @@
             <div id="page-content-wrapper">
                 <nav class="app-topbar" aria-label="Toolbar">
                     <div class="d-flex align-items-center gap-2">
-                        <button class="icon-btn d-lg-none" id="sidebarToggleMainCustomer" type="button" title="Open menu" aria-label="Open menu">
+                        <button class="icon-btn d-lg-none" id="sidebarToggleMainCustomer" type="button" title="Open menu" aria-label="Open menu" aria-controls="customer-sidebar" aria-expanded="false">
                             <i class="bi bi-list" aria-hidden="true"></i>
                         </button>
                         <a href="{% url 'home' %}" class="icon-btn" title="Public website" aria-label="Public website">
@@ -213,7 +210,7 @@
                 </nav>
 
                 <!-- Page Content -->
-                <div class="container-fluid mt-3 px-3 px-lg-4" id="main-content">
+                <main class="container-fluid mt-3 px-3 px-lg-4" id="main-content" tabindex="-1">
                     {% block content %}{% endblock %}
 
                     <!-- Compact Footer -->
@@ -231,7 +228,7 @@
                             </small>
                         </div>
                     </footer>
-                </div>
+                </main>
             </div>
         </div>
 
@@ -248,7 +245,6 @@
         <!-- SCRIPTS -->
         <script src="{% static 'bootstrap/js/bootstrap.bundle.min.js' %}"></script>
         <script src="{% static 'htmx/htmx.min.js' %}"></script>
-        <script src="{% static 'chart.js/chart.umd.js' %}"></script>
         <script src="{% static 'js/app.js' %}"></script>
         <script src="{% static 'js/portal-shell.js' %}" defer></script>
         <script src="{% static 'js/analytics-beacon.js' %}" defer></script>

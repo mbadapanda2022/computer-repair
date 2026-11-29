@@ -218,7 +218,8 @@
                             <button type="button" class="btn btn-sm btn-outline-danger ms-1"
                                     data-bs-toggle="modal" data-bs-target="#upiRejectModal"
                                     data-reject-url="{% url 'accounting:upi_claim_reject' claim.pk %}?next={{ request.GET.urlencode|urlencode }}"
-                                    data-reject-label="{{ claim.contact.name }} — ₹{{ claim.amount|rupee }} ({{ claim.upi_reference }})">
+                                    data-reject-label="{{ claim.contact.name }} — ₹{{ claim.amount|rupee }} ({{ claim.upi_reference }})"
+                                    aria-label="Reject UPI claim {{ claim.upi_reference }}">
                                 <i class="bi bi-x-lg"></i>
                             </button>
                             {% else %}

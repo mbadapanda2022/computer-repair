@@ -17,34 +17,35 @@
    1. DESIGN TOKENS
    ================================================================ */
 :root {
-    /* Brand palette — deep navy + enterprise blue + warm accent */
-    --lp-navy-900: #0a1f3c;
-    --lp-navy-800: #0e2a52;
-    --lp-navy-700: #143a6b;
-    --lp-blue-600: #0d5bd0;
-    --lp-blue-500: #1a73e8;
-    --lp-blue-400: #4d94f0;
-    --lp-cyan-400: #22b8cf;
-    --lp-amber-400: #f6a609;
-    --lp-green-500: #16a34a;
+    /* Deep teal + mint + amber: trustworthy, warm and distinctive. */
+    --lp-navy-900: #0b252b;
+    --lp-navy-800: #103a40;
+    --lp-navy-700: #15545a;
+    --lp-blue-600: #0f766e;
+    --lp-blue-500: #0d9488;
+    --lp-blue-400: #5eead4;
+    --lp-cyan-400: #2dd4bf;
+    --lp-amber-400: #f59e0b;
+    --lp-green-500: #15803d;
 
-    --lp-brand: var(--lp-blue-500);
-    --lp-brand-strong: var(--lp-blue-600);
-    --lp-ink: #10233b;
-    --lp-body-text: #3d4a5c;
-    --lp-muted: #6b7a8d;
+    --lp-brand: #0f766e;
+    --lp-brand-strong: #115e59;
+    --lp-brand-soft: #e6f4f1;
+    --lp-ink: #142b2d;
+    --lp-body-text: #455a5e;
+    --lp-muted: #52666b;
     --lp-surface: #ffffff;
-    --lp-surface-soft: #f4f7fb;
-    --lp-border: #e3e9f1;
+    --lp-surface-soft: #f4f7f5;
+    --lp-border: #dde7e3;
 
-    --lp-gradient-hero: linear-gradient(135deg, var(--lp-navy-900) 0%, var(--lp-navy-700) 48%, var(--lp-blue-600) 100%);
-    --lp-gradient-brand: linear-gradient(90deg, var(--lp-blue-500), var(--lp-cyan-400));
-    --lp-gradient-soft: linear-gradient(180deg, #f7faff 0%, #eef4fc 100%);
+    --lp-gradient-hero: linear-gradient(125deg, #072a30 0%, #0d4a4e 58%, #0f766e 100%);
+    --lp-gradient-brand: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+    --lp-gradient-soft: linear-gradient(180deg, #f7faf8 0%, #eaf3ef 100%);
 
-    --lp-shadow-sm: 0 1px 2px rgba(16, 35, 59, 0.06), 0 2px 8px rgba(16, 35, 59, 0.06);
-    --lp-shadow-md: 0 6px 20px rgba(16, 35, 59, 0.10);
-    --lp-shadow-lg: 0 16px 44px rgba(16, 35, 59, 0.16);
-    --lp-shadow-brand: 0 10px 28px rgba(26, 115, 232, 0.32);
+    --lp-shadow-sm: 0 1px 2px rgba(20, 43, 45, 0.06), 0 2px 8px rgba(20, 43, 45, 0.06);
+    --lp-shadow-md: 0 6px 20px rgba(20, 43, 45, 0.10);
+    --lp-shadow-lg: 0 16px 44px rgba(20, 43, 45, 0.16);
+    --lp-shadow-brand: 0 10px 28px rgba(15, 118, 110, 0.26);
 
     --lp-radius-sm: 10px;
     --lp-radius-md: 16px;
@@ -58,7 +59,7 @@
    2. BASE & TYPOGRAPHY
    ================================================================ */
 body {
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     color: var(--lp-body-text);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -76,7 +77,7 @@ main .text-muted {
 }
 
 ::selection {
-    background: rgba(26, 115, 232, 0.22);
+    background: rgba(15, 118, 110, 0.22);
 }
 
 /* Skip link — first focusable element, hidden until focused */
@@ -191,7 +192,7 @@ main .text-muted {
     transition: all var(--lp-transition);
 }
 .btn-navbar-login:hover {
-    background: rgba(26, 115, 232, 0.08);
+    background: rgba(15, 118, 110, 0.08);
     color: var(--lp-brand-strong);
 }
 .btn-navbar-cta {
@@ -207,7 +208,7 @@ main .text-muted {
 .btn-navbar-cta:hover {
     color: #fff;
     transform: translateY(-1px);
-    box-shadow: 0 12px 30px rgba(26, 115, 232, 0.42);
+    box-shadow: 0 12px 30px rgba(15, 118, 110, 0.42);
 }
 .btn-navbar-account {
     background: linear-gradient(120deg, var(--lp-navy-800), var(--lp-blue-600));
@@ -284,8 +285,8 @@ main .text-muted {
     position: absolute;
     inset: 0;
     background-image:
-        radial-gradient(circle at 82% 18%, rgba(77, 148, 240, 0.32), transparent 42%),
-        radial-gradient(circle at 8% 88%, rgba(34, 184, 207, 0.18), transparent 40%),
+        radial-gradient(circle at 82% 18%, rgba(94, 234, 212, 0.32), transparent 42%),
+        radial-gradient(circle at 8% 88%, rgba(45, 212, 191, 0.18), transparent 40%),
         linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
         linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
     background-size: auto, auto, 44px 44px, 44px 44px;
@@ -348,7 +349,7 @@ main .text-muted {
     margin-bottom: 1rem;
 }
 .hero-title .accent {
-    background: linear-gradient(90deg, #7cc4ff, #53e0d6);
+    background: linear-gradient(90deg, #5eead4, #2dd4bf);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -374,7 +375,7 @@ main .text-muted {
     transition: all var(--lp-transition);
 }
 .btn-hero-primary:hover {
-    background: #eef5ff;
+    background: #e6f4f1;
     color: var(--lp-navy-900);
     transform: translateY(-2px);
     box-shadow: 0 16px 40px rgba(4, 12, 24, 0.42);
@@ -435,7 +436,7 @@ main .text-muted {
 .hero-visual .hero-img-glow {
     position: absolute;
     inset: 8% -4% -8% 6%;
-    background: linear-gradient(135deg, rgba(124, 196, 255, 0.28), rgba(83, 224, 214, 0.16));
+    background: linear-gradient(135deg, rgba(94, 234, 212, 0.28), rgba(45, 212, 191, 0.16));
     filter: blur(38px);
     border-radius: 40px;
     z-index: -1;
@@ -495,7 +496,7 @@ main .text-muted {
 .section-eyebrow {
     display: inline-block;
     color: var(--lp-brand);
-    background: rgba(26, 115, 232, 0.09);
+    background: rgba(15, 118, 110, 0.09);
     border-radius: var(--lp-radius-pill);
     padding: 0.32rem 1rem;
     font-size: 0.8rem;
@@ -547,8 +548,8 @@ main .text-muted {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 15% 20%, rgba(124, 196, 255, 0.22), transparent 45%),
-        radial-gradient(circle at 85% 80%, rgba(83, 224, 214, 0.16), transparent 45%);
+        radial-gradient(circle at 15% 20%, rgba(94, 234, 212, 0.22), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(45, 212, 191, 0.16), transparent 45%);
     pointer-events: none;
 }
 .stat-tile {
@@ -589,9 +590,8 @@ main .text-muted {
     transition: transform var(--lp-transition), box-shadow var(--lp-transition), border-color var(--lp-transition);
 }
 .feature-card:hover {
-    transform: translateY(-6px);
     box-shadow: var(--lp-shadow-md);
-    border-color: rgba(26, 115, 232, 0.35);
+    border-color: rgba(15, 118, 110, 0.35);
 }
 .feature-card .feature-icon {
     width: 64px;
@@ -602,7 +602,7 @@ main .text-muted {
     align-items: center;
     justify-content: center;
     font-size: 1.7rem;
-    background: rgba(26, 115, 232, 0.1);
+    background: rgba(15, 118, 110, 0.1);
     color: var(--lp-brand);
     transition: all var(--lp-transition);
 }
@@ -626,7 +626,7 @@ main .text-muted {
 }
 /* Per-card accent colours via modifier classes */
 .feature-card .feature-icon.tone-success { background: rgba(22, 163, 74, 0.1);  color: var(--lp-green-500); }
-.feature-card .feature-icon.tone-info    { background: rgba(34, 184, 207, 0.12); color: var(--lp-cyan-400); }
+.feature-card .feature-icon.tone-info    { background: rgba(45, 212, 191, 0.12); color: var(--lp-cyan-400); }
 .feature-card .feature-icon.tone-amber   { background: rgba(246, 166, 9, 0.13);  color: var(--lp-amber-400); }
 .feature-card .feature-icon.tone-danger  { background: rgba(220, 53, 69, 0.1);   color: #dc3545; }
 .feature-card:hover .feature-icon[class*="tone-"] {
@@ -654,7 +654,7 @@ main .text-muted {
 #servicesCarousel .carousel-item .card:hover {
     transform: translateY(-8px) scale(1.015);
     box-shadow: var(--lp-shadow-lg);
-    border-color: rgba(26, 115, 232, 0.4) !important;
+    border-color: rgba(15, 118, 110, 0.4) !important;
 }
 #servicesCarousel .service-icon {
     width: 110px;
@@ -695,18 +695,19 @@ main .text-muted {
     background-color: var(--lp-brand-strong);
 }
 #servicesCarousel .carousel-indicators button {
-    width: 10px;
-    height: 10px;
-    border: none;
+    width: 24px;
+    height: 24px;
+    border: 8px solid var(--lp-border);
     border-radius: var(--lp-radius-pill);
-    background: var(--lp-border);
-    margin: 0 4px;
+    background: transparent;
+    margin: 0 2px;
     opacity: 1;
-    transition: all var(--lp-transition);
+    transition: border-color var(--lp-transition), width var(--lp-transition);
 }
 #servicesCarousel .carousel-indicators button.active {
-    width: 26px;
-    background: var(--lp-brand);
+    width: 34px;
+    border-color: var(--lp-brand);
+    background: transparent;
     transform: none;
 }
 
@@ -788,7 +789,7 @@ main .text-muted {
     text-decoration: none;
 }
 .testimonial-card .google-review-source:hover {
-    color: var(--lp-blue-600, #1a73e8);
+    color: var(--lp-brand-strong);
     text-decoration: underline;
 }
 
@@ -816,7 +817,7 @@ main .text-muted {
 }
 #faqAccordion .accordion-button:not(.collapsed) {
     color: var(--lp-brand-strong);
-    background: rgba(26, 115, 232, 0.05);
+    background: rgba(15, 118, 110, 0.05);
 }
 #faqAccordion .accordion-body {
     color: var(--lp-body-text);
@@ -862,7 +863,7 @@ main .text-muted {
 }
 .contact-panel .form-control:focus {
     border-color: var(--lp-brand);
-    box-shadow: 0 0 0 0.22rem rgba(26, 115, 232, 0.16);
+    box-shadow: 0 0 0 0.22rem rgba(15, 118, 110, 0.16);
 }
 .map-frame iframe,
 .map-frame embed,
@@ -891,7 +892,7 @@ main .text-muted {
 .btn-send-message:hover {
     color: #fff;
     transform: translateY(-2px);
-    box-shadow: 0 14px 34px rgba(26, 115, 232, 0.45);
+    box-shadow: 0 14px 34px rgba(15, 118, 110, 0.45);
 }
 
 /* Google review CTA */
@@ -928,7 +929,7 @@ main .text-muted {
     content: "";
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 88% 15%, rgba(124, 196, 255, 0.28), transparent 46%);
+    background: radial-gradient(circle at 88% 15%, rgba(94, 234, 212, 0.28), transparent 46%);
     pointer-events: none;
 }
 .cta-band h2 {
@@ -968,7 +969,7 @@ main .text-muted {
 }
 .public-footer a:hover,
 .public-footer a:focus-visible {
-    color: #7cc4ff;
+    color: #5eead4;
 }
 .public-footer .footer-links a {
     display: inline-flex;
@@ -1038,12 +1039,13 @@ main .text-muted {
    11. DARK MODE
    ================================================================ */
 [data-bs-theme="dark"] {
-    --lp-ink: #eaf1f9;
-    --lp-body-text: #b7c2d0;
-    --lp-muted: #8b98a9;
-    --lp-surface: #1d2228;
-    --lp-surface-soft: #14181c;
-    --lp-border: #2c3440;
+    --lp-ink: #e7f3ef;
+    --lp-body-text: #bdd0cb;
+    --lp-muted: #9cb1ac;
+    --lp-surface: #142428;
+    --lp-surface-soft: #1b3034;
+    --lp-border: #2b4548;
+    --lp-brand-soft: #173b3b;
 }
 [data-bs-theme="dark"] body {
     background-color: #101418;
@@ -1091,7 +1093,7 @@ main .text-muted {
     color: var(--lp-blue-400);
 }
 [data-bs-theme="dark"] .btn-navbar-login:hover {
-    background: rgba(77, 148, 240, 0.12);
+    background: rgba(94, 234, 212, 0.12);
     color: var(--lp-blue-400);
 }
 [data-bs-theme="dark"] .btn-google-review {
@@ -1108,25 +1110,26 @@ main .text-muted {
    12. ACCESSIBILITY & MOTION
    ================================================================ */
 :where(a, button, .btn, [tabindex], input, select, textarea):focus-visible {
-    outline: 3px solid rgba(26, 115, 232, 0.55);
+    outline: 3px solid rgba(15, 118, 110, 0.55);
     outline-offset: 2px;
     border-radius: 6px;
 }
 
-/* Scroll-reveal (JS adds .revealed; default state is visible if JS off) */
+/* Content stays visible unless JavaScript successfully opts into animation. */
 .reveal {
+    opacity: 1;
+    transform: none;
+}
+html.reveal-ready .reveal:not(.revealed) {
     opacity: 0;
     transform: translateY(14px);
-    transition: opacity 0.3s ease-out, transform 0.3s ease-out;
 }
 .reveal.revealed {
     opacity: 1;
     transform: none;
 }
-/* No-JS safety: keep content visible if IntersectionObserver never runs */
-html.no-reveal-js .reveal {
-    opacity: 1;
-    transform: none;
+html.reveal-ready .reveal {
+    transition: opacity 0.3s ease-out, transform 0.3s ease-out;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1138,7 +1141,8 @@ html.no-reveal-js .reveal {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
-    .reveal {
+    .reveal,
+    html.reveal-ready .reveal:not(.revealed) {
         opacity: 1;
         transform: none;
     }
@@ -1269,7 +1273,7 @@ html.no-reveal-js .reveal {
 
 .track-input:focus {
     border-color: var(--lp-brand);
-    box-shadow: 0 0 0 4px rgba(26, 115, 232, 0.12);
+    box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
     background: var(--lp-surface);
 }
 
@@ -1452,8 +1456,8 @@ html.no-reveal-js .reveal {
 
 /* --- Colour polish: calmer neutrals, solid corporate navy bands --- */
 :root {
-    --lp-gradient-soft: linear-gradient(180deg, #f7f9fc 0%, #f0f4f9 100%);
-    --lp-gradient-navy: linear-gradient(125deg, #0a1f3c 0%, #10294d 60%, #143a6b 100%);
+    --lp-gradient-soft: linear-gradient(180deg, #f7faf8 0%, #eaf3ef 100%);
+    --lp-gradient-navy: linear-gradient(125deg, #072a30 0%, #103a40 60%, #15545a 100%);
 }
 .stats-band,
 .cta-band {
@@ -1461,8 +1465,8 @@ html.no-reveal-js .reveal {
 }
 .hero-modern::before {
     background-image:
-        radial-gradient(circle at 82% 18%, rgba(77, 148, 240, 0.20), transparent 42%),
-        radial-gradient(circle at 8% 88%, rgba(34, 184, 207, 0.10), transparent 40%),
+        radial-gradient(circle at 82% 18%, rgba(94, 234, 212, 0.20), transparent 42%),
+        radial-gradient(circle at 8% 88%, rgba(45, 212, 191, 0.10), transparent 40%),
         linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
         linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
 }
@@ -1604,7 +1608,7 @@ main section.pb-5 { padding-bottom: 2.4rem !important; }
     position: relative;
     height: clamp(230px, 24vw, 310px);
     overflow: hidden;
-    background: linear-gradient(135deg, #eef4ff, #e3fbf6);
+    background: linear-gradient(135deg, #e6f4f1, #e3fbf6);
 }
 .service-grid .service-media img {
     display: block;
@@ -1623,7 +1627,7 @@ main section.pb-5 { padding-bottom: 2.4rem !important; }
     align-items: center;
     justify-content: center;
     font-size: 4.5rem;
-    color: #0d6efd;
+    color: #0f766e;
 }
 .service-grid .service-media-shade {
     position: absolute;
@@ -1656,25 +1660,25 @@ main section.pb-5 { padding-bottom: 2.4rem !important; }
 .service-grid .service-cta {
     font-weight: 600;
     text-decoration: none;
-    color: #0d6efd;
+    color: #0f766e;
     transition: color 0.2s ease, gap 0.2s ease;
 }
 .service-grid .service-cta:hover {
-    color: #0a58ca;
+    color: #115e59;
 }
 /* staggered entrance inside the scroll-reveal system */
 .service-grid .reveal {
     transition-delay: calc(var(--sd, 0) * 45ms);
 }
 [data-bs-theme="dark"] .service-grid .service-card {
-    background: #111a2c;
+    background: #102a2e;
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
 }
 [data-bs-theme="dark"] .service-grid .service-desc {
     color: #9fb0c5;
 }
 [data-bs-theme="dark"] .service-grid .service-media {
-    background: linear-gradient(135deg, #16233c, #10203a);
+    background: linear-gradient(135deg, #103a40, #0b252b);
 }
 @media (max-width: 575.98px) {
     .service-grid .service-media {
@@ -1732,7 +1736,7 @@ main section.pb-5 { padding-bottom: 2.4rem !important; }
     width: 44px;
     height: 44px;
     font-size: 1.15rem;
-    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    background: linear-gradient(135deg, #0f766e, #115e59);
 }
 
 .float-btn-wa .float-pulse {

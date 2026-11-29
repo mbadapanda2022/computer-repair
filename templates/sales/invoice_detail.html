@@ -453,7 +453,8 @@
                             <td class="text-end fw-bold text-danger">−₹{{ cn.total_amount|rupee }}</td>
                             <td class="text-center">
                                 <a href="{% url 'accounting:credit_note_print' cn.pk %}"
-                                   class="btn btn-sm btn-outline-info" target="_blank">
+                                   class="btn btn-sm btn-outline-info" target="_blank"
+                                   aria-label="Print credit note {{ cn.credit_note_number }}">
                                     <i class="bi bi-printer"></i>
                                 </a>
                             </td>

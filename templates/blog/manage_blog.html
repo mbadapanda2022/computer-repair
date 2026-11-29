@@ -25,6 +25,7 @@
 {% endblock %}
 
 {% block extra_js %}
+{{ editor_form.media }}
 <script>
     document.body.addEventListener('htmx:afterOnLoad', function(evt) {
         if (evt.detail.xhr && evt.detail.xhr.getResponseHeader('HX-Redirect')) {

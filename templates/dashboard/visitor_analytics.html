@@ -68,7 +68,7 @@
                 <div class="card-header bg-white fw-semibold">Visitors each day <span class="text-muted fw-normal small">(bars = total visits, line = different people)</span></div>
                 <div class="card-body">
                     {% if daily %}
-                    <canvas id="visitsChart" height="120"></canvas>
+                    <canvas id="visitsChart" height="120" role="img" aria-label="Website visits and unique visitors by day">Website visits and unique visitors by day.</canvas>
                     {% else %}
                     <div class="text-muted text-center py-5">No visits recorded yet in this period.</div>
                     {% endif %}
@@ -101,7 +101,7 @@
     </div>
 
     <!-- ══════════ HOW TO READ ══════════ -->
-    <div class="alert border-0 shadow-sm mb-3" style="background:#eef5ff">
+    <div class="alert border-0 shadow-sm mb-3" style="background:var(--pp-brand-soft)">
         <div class="fw-semibold mb-1"><i class="bi bi-question-circle me-1"></i>How to read the table below</div>
         <div class="small">
             Each row is <strong>one visit by one person</strong>.
@@ -279,6 +279,7 @@
 {% endblock %}
 
 {% block extra_js %}
+<script src="{% static 'chart.js/chart.umd.js' %}"></script>
 <script>
 (function () {
     'use strict';
@@ -361,7 +362,7 @@
                     type: 'bar',
                     label: 'Visits',
                     data: [{% for d in daily %}{{ d.visits }}{% if not forloop.last %},{% endif %}{% endfor %}],
-                    backgroundColor: 'rgba(13,110,253,0.55)',
+                    backgroundColor: 'rgba(15,118,110,0.55)',
                     borderRadius: 4,
                 },
                 {

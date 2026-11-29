@@ -8,8 +8,10 @@
                     {% if service.image %}
                         <img src="{{ service.image.url|cloudinary_fill:'880x600' }}"
                              alt="{{ service.title }}"
+                             width="880" height="600"
                              onerror="this.style.visibility='hidden'"
-                             loading="{% if forloop.counter0 < 3 %}eager{% else %}lazy{% endif %}">
+                             loading="{% if forloop.counter0 < 3 %}eager{% else %}lazy{% endif %}"
+                             decoding="async">
                     {% elif service.icon %}
                         <div class="service-media-fallback"><i class="bi {{ service.icon }}"></i></div>
                     {% else %}

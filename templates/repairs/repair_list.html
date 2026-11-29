@@ -98,7 +98,7 @@
                         <span class="input-group-text"><i class="bi bi-search"></i></span>
                         <input type="text" class="form-control"
                                placeholder="Search #, customer, device..."
-                               name="search" value="{{ search }}"
+                               name="search" value="{{ search }}" aria-label="Search repairs"
                                hx-get="{% url 'accounting:repair_list' %}"
                                hx-trigger="keyup changed delay:300ms"
                                hx-target="#repair-table-container"
@@ -108,7 +108,7 @@
                     </div>
                 </div>
                 <div class="col-md-2">
-                    <select class="form-select" name="status"
+                    <select class="form-select" name="status" aria-label="Filter by repair status"
                             hx-get="{% url 'accounting:repair_list' %}"
                             hx-trigger="change"
                             hx-target="#repair-table-container"
@@ -123,7 +123,7 @@
                     </select>
                 </div>
                 <div class="col-md-2">
-                    <select class="form-select" name="customer"
+                    <select class="form-select" name="customer" aria-label="Filter by customer"
                             hx-get="{% url 'accounting:repair_list' %}"
                             hx-trigger="change"
                             hx-target="#repair-table-container"
@@ -141,7 +141,7 @@
                 </div>
                 <div class="col-md-2">
                     <input type="date" class="form-control" name="date_from" value="{{ date_from }}"
-                           placeholder="From"
+                           placeholder="From" aria-label="Repair date from"
                            hx-get="{% url 'accounting:repair_list' %}"
                            hx-trigger="change"
                            hx-target="#repair-table-container"
@@ -151,7 +151,7 @@
                 </div>
                 <div class="col-md-2">
                     <input type="date" class="form-control" name="date_to" value="{{ date_to }}"
-                           placeholder="To"
+                           placeholder="To" aria-label="Repair date to"
                            hx-get="{% url 'accounting:repair_list' %}"
                            hx-trigger="change"
                            hx-target="#repair-table-container"
@@ -166,6 +166,7 @@
                             hx-include="#repair-filter-form"
                             hx-vals='{"reset": "true"}'
                             hx-push-url="true"
+                            aria-label="Reset repair filters"
                             title="Reset filters">
                         <i class="bi bi-arrow-counterclockwise"></i>
                     </button>

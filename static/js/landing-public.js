@@ -16,15 +16,10 @@
     var revealEls = document.querySelectorAll(".reveal");
     if (!revealEls.length) return;
 
-    if (!("IntersectionObserver" in window)) {
-        document.documentElement.classList.add("no-reveal-js");
-        return;
-    }
+    if (!("IntersectionObserver" in window)) return;
     var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) {
-        document.documentElement.classList.add("no-reveal-js");
-        return;
-    }
+    if (prefersReduced) return;
+    document.documentElement.classList.add("reveal-ready");
     var io = new IntersectionObserver(
         function (entries) {
             entries.forEach(function (entry) {

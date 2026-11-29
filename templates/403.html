@@ -1,19 +1,11 @@
-<!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>403 – Access Denied</title>
-    <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
-</head>
-<body class="bg-light">
-    <div class="container min-vh-100 d-flex align-items-center justify-content-center">
-        <div class="text-center">
-            <div class="display-1 fw-bold text-danger">403</div>
-            <h3 class="mt-3">Access Denied</h3>
-            <p class="text-muted">You do not have permission to view this page.</p>
-            <a href="/" class="btn btn-primary mt-3">← Back to Home</a>
-        </div>
-    </div>
-</body>
-</html>
+{% extends "error_base.html" %}
+{% block title %}403 – Access Denied{% endblock %}
+{% block error_accent %}#b91c1c{% endblock %}
+{% block error_code %}403{% endblock %}
+{% block error_label %}403{% endblock %}
+{% block heading %}Access Denied{% endblock %}
+{% block message %}You do not have permission to view this page. If you believe this is a mistake, contact your administrator.{% endblock %}
+{% block actions %}
+    <a class="error-btn error-btn-primary" href="/">Back to Home</a>
+{% endblock %}
+{% block footnote %}Your account may need additional permissions to continue.{% endblock %}

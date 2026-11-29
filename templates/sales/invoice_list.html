@@ -80,7 +80,7 @@
                     <div class="input-group">
                         <span class="input-group-text"><i class="bi bi-search"></i></span>
                         <input type="text" class="form-control" placeholder="Search # or customer..."
-                               name="search" value="{{ search }}"
+                               name="search" value="{{ search }}" aria-label="Search invoices"
                                hx-get="{% url 'accounting:invoice_list' %}"
                                hx-trigger="keyup changed delay:300ms"
                                hx-target="#invoice-table-container"
@@ -89,7 +89,7 @@
                     </div>
                 </div>
                 <div class="col-md-2">
-                    <select class="form-select" name="customer"
+                    <select class="form-select" name="customer" aria-label="Filter by customer"
                             hx-get="{% url 'accounting:invoice_list' %}"
                             hx-trigger="change"
                             hx-target="#invoice-table-container"
@@ -105,7 +105,7 @@
                     </select>
                 </div>
                 <div class="col-md-2">
-                    <select class="form-select" name="status"
+                    <select class="form-select" name="status" aria-label="Filter by invoice status"
                             hx-get="{% url 'accounting:invoice_list' %}"
                             hx-trigger="change"
                             hx-target="#invoice-table-container"
@@ -121,6 +121,7 @@
                 </div>
                 <div class="col-md-2">
                     <input type="date" class="form-control" name="date_from" value="{{ date_from }}"
+                           aria-label="Invoice date from"
                            hx-get="{% url 'accounting:invoice_list' %}"
                            hx-trigger="change"
                            hx-target="#invoice-table-container"
@@ -129,6 +130,7 @@
                 </div>
                 <div class="col-md-2">
                     <input type="date" class="form-control" name="date_to" value="{{ date_to }}"
+                           aria-label="Invoice date to"
                            hx-get="{% url 'accounting:invoice_list' %}"
                            hx-trigger="change"
                            hx-target="#invoice-table-container"
@@ -141,6 +143,7 @@
                        hx-get="{% url 'accounting:invoice_list' %}"
                        hx-target="#invoice-table-container"
                        hx-push-url="true"
+                       aria-label="Reset invoice filters"
                        title="Reset filters">
                         <i class="bi bi-arrow-counterclockwise"></i>
                     </a>

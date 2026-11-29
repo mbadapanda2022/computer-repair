@@ -14,7 +14,7 @@
         <table width="100%" max-width="600" cellpadding="0" cellspacing="0" style="max-width:600px; background-color:#ffffff; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.06); overflow:hidden; margin:0 auto;">
           <!-- Header with Logo & Brand -->
           <tr>
-            <td style="padding:30px 30px 10px 30px; text-align:center; background:linear-gradient(135deg, #0d6efd, #0a58ca);">
+            <td style="padding:30px 30px 10px 30px; text-align:center; background:linear-gradient(135deg, #0f766e, #115e59);">
               {% if logo_url %}
               <img src="{{ logo_url }}" alt="{{ company.name }}" style="height:50px; width:auto; border-radius:8px; background:#fff; padding:6px 12px;">
               {% endif %}
@@ -31,8 +31,8 @@
                 Your OTP for <strong>{{ purpose }}</strong> is:
               </p>
               <!-- OTP Box -->
-              <div style="background:#f0f7ff; border-radius:12px; padding:20px; text-align:center; margin:20px 0; border:2px dashed #0d6efd;">
-                <span style="font-size:40px; font-weight:800; color:#0d6efd; letter-spacing:8px; font-family: monospace;">
+              <div style="background:#ecfdf5; border-radius:12px; padding:20px; text-align:center; margin:20px 0; border:2px dashed #0f766e;">
+                <span style="font-size:40px; font-weight:800; color:#0f766e; letter-spacing:8px; font-family: monospace;">
                   {{ otp }}
                 </span>
               </div>
@@ -47,7 +47,7 @@
               <table width="100%" cellpadding="0" cellspacing="0">
                 <tr>
                   <td align="center">
-                    <a href="{{ site_base }}/verify-otp/" style="display:inline-block; background:#0d6efd; color:#ffffff; padding:12px 30px; border-radius:50px; text-decoration:none; font-weight:600; font-size:16px;">
+                    <a href="{{ site_base }}/verify-otp/" style="display:inline-block; background:#0f766e; color:#ffffff; padding:12px 30px; border-radius:50px; text-decoration:none; font-weight:600; font-size:16px;">
                       Verify Now
                     </a>
                   </td>
@@ -64,8 +64,8 @@
                 {{ company.address }}
               </p>
               <p style="margin:0;">
-                {% if company.email %}<a href="mailto:{{ company.email }}" style="color:#0d6efd; text-decoration:none;">{{ company.email }}</a>{% endif %}
-                {% if company.phone %} &bull; <a href="tel:{{ company.phone }}" style="color:#0d6efd; text-decoration:none;">{{ company.phone }}</a>{% endif %}
+                {% if company.email %}<a href="mailto:{{ company.email }}" style="color:#0f766e; text-decoration:none;">{{ company.email }}</a>{% endif %}
+                {% if company.phone %} &bull; <a href="tel:{{ company.phone }}" style="color:#0f766e; text-decoration:none;">{{ company.phone }}</a>{% endif %}
               </p>
             </td>
           </tr>

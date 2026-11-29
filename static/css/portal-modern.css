@@ -19,33 +19,37 @@
    1. TOKENS (mirrors landing-modern.css)
    ================================================================ */
 :root {
-    --pp-navy-900: #0a1f3c;
-    --pp-navy-800: #0e2a52;
-    --pp-navy-700: #143a6b;
-    --pp-blue-600: #0d5bd0;
-    --pp-blue-500: #1a73e8;
-    --pp-blue-400: #4d94f0;
-    --pp-cyan-400: #22b8cf;
-    --pp-amber-400: #f6a609;
-    --pp-green-500: #16a34a;
+    --pp-navy-900: #0b252b;
+    --pp-navy-800: #103a40;
+    --pp-navy-700: #15545a;
+    --pp-blue-600: #0f766e;
+    --pp-blue-500: #0d9488;
+    --pp-blue-400: #5eead4;
+    --pp-cyan-400: #2dd4bf;
+    --pp-amber-400: #f59e0b;
+    --pp-green-500: #15803d;
 
-    --pp-brand: var(--pp-blue-500);
-    --pp-brand-strong: var(--pp-blue-600);
-    --pp-ink: #10233b;
-    --pp-body-text: #3d4a5c;
-    --pp-muted: #6b7a8d;
+    --pp-brand: #0f766e;
+    --pp-brand-strong: #115e59;
+    --pp-brand-soft: #e6f4f1;
+    --pp-ink: #142b2d;
+    --pp-body-text: #455a5e;
+    --pp-muted: #52666b;
     --pp-surface: #ffffff;
-    --pp-surface-soft: #f4f7fb;
-    --pp-border: #e3e9f1;
+    --pp-surface-soft: #f4f7f5;
+    --pp-border: #dde7e3;
 
-    --pp-gradient-sidebar: linear-gradient(185deg, #0a1f3c 0%, #0e2a52 55%, #123a66 100%);
-    --pp-gradient-brand: linear-gradient(90deg, var(--pp-blue-500), var(--pp-cyan-400));
-    --pp-gradient-page: linear-gradient(180deg, #f7f9fd 0%, #eef3fa 100%);
+    --pp-gradient-sidebar: linear-gradient(185deg, #072a30 0%, #103a40 55%, #15545a 100%);
+    --pp-gradient-brand: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+    --pp-gradient-page: linear-gradient(180deg, #f7faf8 0%, #eaf3ef 100%);
 
-    --pp-shadow-sm: 0 1px 2px rgba(16, 35, 59, 0.06), 0 2px 8px rgba(16, 35, 59, 0.05);
-    --pp-shadow-md: 0 6px 20px rgba(16, 35, 59, 0.09);
-    --pp-shadow-lg: 0 16px 44px rgba(16, 35, 59, 0.15);
-    --pp-shadow-brand: 0 8px 22px rgba(26, 115, 232, 0.30);
+    --pp-shadow-sm: 0 1px 2px rgba(20, 43, 45, 0.06), 0 2px 8px rgba(20, 43, 45, 0.05);
+    --pp-shadow-md: 0 6px 20px rgba(20, 43, 45, 0.09);
+    --pp-shadow-lg: 0 16px 44px rgba(20, 43, 45, 0.15);
+    --pp-shadow-brand: 0 8px 22px rgba(15, 118, 110, 0.24);
+
+    --bs-primary: #0f766e;
+    --bs-primary-rgb: 15, 118, 110;
 
     --pp-radius-sm: 10px;
     --pp-radius-md: 14px;
@@ -58,7 +62,7 @@
    2. APP SHELL
    ================================================================ */
 body {
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     color: var(--pp-body-text);
     -webkit-font-smoothing: antialiased;
 }
@@ -246,10 +250,10 @@ body {
 #customer-sidebar .nav-link.active,
 #sidebar .nav-link.active:hover,
 #customer-sidebar .nav-link.active:hover {
-    background: var(--pp-gradient-brand);
+    background: var(--pp-brand);
     color: #fff;
     font-weight: 600;
-    box-shadow: var(--pp-shadow-brand);
+    box-shadow: inset 3px 0 0 var(--pp-blue-400), var(--pp-shadow-brand);
 }
 #sidebar .nav-link i,
 #customer-sidebar .nav-link i {
@@ -385,7 +389,7 @@ body {
 .icon-btn:hover {
     border-color: var(--pp-brand);
     color: var(--pp-brand);
-    background: rgba(26, 115, 232, 0.06);
+    background: rgba(15, 118, 110, 0.06);
 }
 [data-bs-theme="dark"] .icon-btn {
     background: var(--pp-surface);
@@ -453,7 +457,7 @@ body {
     border-radius: var(--pp-radius-md);
     box-shadow: var(--pp-shadow-sm);
     margin-bottom: 1.25rem;
-    transition: transform var(--pp-transition), box-shadow var(--pp-transition);
+    transition: box-shadow var(--pp-transition), border-color var(--pp-transition);
 }
 #page-content-wrapper .card:hover {
     box-shadow: var(--pp-shadow-md);
@@ -481,9 +485,8 @@ body {
     transition: transform var(--pp-transition), box-shadow var(--pp-transition), border-color var(--pp-transition);
 }
 .stat-card:hover {
-    transform: translateY(-4px);
     box-shadow: var(--pp-shadow-md);
-    border-color: rgba(26, 115, 232, 0.35);
+    border-color: rgba(15, 118, 110, 0.35);
 }
 .stat-card .stat-icon {
     width: 52px;
@@ -494,13 +497,13 @@ body {
     justify-content: center;
     font-size: 1.45rem;
     flex-shrink: 0;
-    background: rgba(26, 115, 232, 0.1);
+    background: rgba(15, 118, 110, 0.1);
     color: var(--pp-brand);
 }
 .stat-card .stat-icon.tone-success { background: rgba(22, 163, 74, 0.1);  color: var(--pp-green-500); }
 .stat-card .stat-icon.tone-danger  { background: rgba(220, 53, 69, 0.1);  color: #dc3545; }
 .stat-card .stat-icon.tone-warning { background: rgba(246, 166, 9, 0.13); color: #d18700; }
-.stat-card .stat-icon.tone-info    { background: rgba(34, 184, 207, 0.12); color: #0e94a8; }
+.stat-card .stat-icon.tone-info    { background: rgba(45, 212, 191, 0.12); color: #0d9488; }
 .stat-card .stat-label {
     font-size: 0.76rem;
     font-weight: 600;
@@ -548,15 +551,14 @@ body {
     border-style: solid;
     border-color: var(--pp-brand);
     color: var(--pp-brand-strong);
-    background: rgba(26, 115, 232, 0.05);
-    transform: translateY(-3px);
+    background: var(--pp-brand-soft);
     box-shadow: var(--pp-shadow-sm);
 }
 .quick-action:hover i { transform: scale(1.15); }
 .quick-action.qa-success i { color: var(--pp-green-500); }
 .quick-action.qa-warning i { color: #d18700; }
 .quick-action.qa-danger  i { color: #dc3545; }
-.quick-action.qa-info    i { color: #0e94a8; }
+.quick-action.qa-info    i { color: #0d9488; }
 
 /* ================================================================
    6. TABLES & LISTS
@@ -583,7 +585,7 @@ body {
     background: #232a33 !important;
 }
 .table-hover tbody tr:hover {
-    background-color: rgba(26, 115, 232, 0.05);
+    background-color: rgba(15, 118, 110, 0.05);
 }
 .table-responsive { -webkit-overflow-scrolling: touch; }
 
@@ -624,7 +626,17 @@ body {
 .form-control:focus,
 .form-select:focus {
     border-color: var(--pp-brand);
-    box-shadow: 0 0 0 0.2rem rgba(26, 115, 232, 0.15);
+    box-shadow: 0 0 0 0.2rem rgba(15, 118, 110, 0.15);
+}
+.focus .ts-control,
+.plugin-dropdown_input.focus .ts-dropdown .dropdown-input {
+    border-color: var(--pp-brand);
+    box-shadow: 0 0 0 0.2rem rgba(15, 118, 110, 0.15);
+    outline: 0;
+}
+.ts-wrapper.multi .ts-control > div.active {
+    background: var(--pp-brand);
+    color: #fff;
 }
 
 /* Buttons */
@@ -635,16 +647,17 @@ body {
 }
 #page-content-wrapper .btn-primary,
 .btn-pp-primary {
-    background: var(--pp-gradient-brand);
-    border: none;
+    background: var(--pp-brand);
+    border: 1px solid var(--pp-brand);
     color: #fff;
     box-shadow: var(--pp-shadow-brand);
 }
 #page-content-wrapper .btn-primary:hover,
 .btn-pp-primary:hover {
+    background: var(--pp-brand-strong);
+    border-color: var(--pp-brand-strong);
     color: #fff;
-    transform: translateY(-1px);
-    box-shadow: 0 10px 26px rgba(26, 115, 232, 0.42);
+    box-shadow: var(--pp-shadow-sm);
 }
 
 .modal-content {
@@ -677,7 +690,7 @@ body {
 }
 .dropdown-item:hover,
 .dropdown-item:focus {
-    background: rgba(26, 115, 232, 0.08);
+    background: rgba(15, 118, 110, 0.08);
     color: var(--pp-brand-strong);
 }
 .toast {
@@ -705,8 +718,8 @@ body {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 80% 12%, rgba(77, 148, 240, 0.28), transparent 42%),
-        radial-gradient(circle at 10% 90%, rgba(34, 184, 207, 0.18), transparent 40%),
+        radial-gradient(circle at 80% 12%, rgba(94, 234, 212, 0.28), transparent 42%),
+        radial-gradient(circle at 10% 90%, rgba(45, 212, 191, 0.18), transparent 40%),
         linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
         linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
     background-size: auto, auto, 44px 44px, 44px 44px;
@@ -767,7 +780,7 @@ body {
 .auth-card .btn-auth:hover {
     color: #fff;
     transform: translateY(-2px);
-    box-shadow: 0 14px 34px rgba(26, 115, 232, 0.45);
+    box-shadow: 0 14px 34px rgba(15, 118, 110, 0.45);
 }
 .auth-card .auth-foot {
     text-align: center;
@@ -786,12 +799,13 @@ body {
    10. DARK MODE
    ================================================================ */
 [data-bs-theme="dark"] {
-    --pp-ink: #eaf1f9;
-    --pp-body-text: #b7c2d0;
-    --pp-muted: #8b98a9;
-    --pp-surface: #1d2228;
-    --pp-surface-soft: #232a33;
-    --pp-border: #2c3440;
+    --pp-ink: #e7f3ef;
+    --pp-body-text: #bdd0cb;
+    --pp-muted: #9cb1ac;
+    --pp-surface: #142428;
+    --pp-surface-soft: #1b3034;
+    --pp-border: #2b4548;
+    --pp-brand-soft: #173b3b;
 }
 [data-bs-theme="dark"] body { background-color: #101418; }
 [data-bs-theme="dark"] #sidebar,
@@ -825,7 +839,7 @@ body {
    11. ACCESSIBILITY & RESPONSIVE
    ================================================================ */
 :where(a, button, .btn, [tabindex], input, select, textarea):focus-visible {
-    outline: 3px solid rgba(26, 115, 232, 0.55);
+    outline: 3px solid rgba(15, 118, 110, 0.55);
     outline-offset: 2px;
     border-radius: 6px;
 }
@@ -833,7 +847,9 @@ body {
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }
 
@@ -850,6 +866,10 @@ body {
         padding-left: 0.9rem;
         padding-right: 0.9rem;
     }
+    .icon-btn,
+    .sidebar-toggle-btn { width: 44px; height: 44px; }
+    #sidebar .nav-link,
+    #customer-sidebar .nav-link { min-height: 44px; }
     .page-title { font-size: 1.2rem; }
     .page-sub { margin-left: 0; }
     .page-head { margin-bottom: 1rem; }

@@ -11,15 +11,15 @@
     <link href="{% static 'bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
     <style>
         :root {
-            --tk-navy: #0a1f3c;
-            --tk-navy-2: #0e2a52;
-            --tk-blue: #1a73e8;
-            --tk-blue-dark: #0d5bd0;
-            --tk-cyan: #22b8cf;
-            --tk-amber: #f6a609;
-            --tk-bg: #f2f5fa;
-            --tk-border: #e3e9f2;
-            --tk-muted: #6b7a90;
+            --tk-navy: #0b252b;
+            --tk-navy-2: #103a40;
+            --tk-blue: #0f766e;
+            --tk-blue-dark: #0f766e;
+            --tk-cyan: #0d9488;
+            --tk-amber: #f59e0b;
+            --tk-bg: #f4f7f5;
+            --tk-border: #dde7e3;
+            --tk-muted: #667b7e;
             --tk-green: #16a34a;
             --tk-red: #dc3545;
         }
@@ -54,7 +54,7 @@
             width: 38px; height: 38px; border-radius: 10px;
             background: linear-gradient(135deg, var(--tk-blue), var(--tk-cyan));
             display: grid; place-items: center; font-size: 1.15rem;
-            box-shadow: 0 6px 16px rgba(34,184,207,.35);
+            box-shadow: 0 6px 16px rgba(13,148,136,.35);
         }
         .job-chip {
             background: rgba(255,255,255,.12);
@@ -95,7 +95,7 @@
         .progress-head .pct { font-weight: 800; color: var(--tk-blue); }
         .progress-rail {
             height: 12px; border-radius: 999px;
-            background: #e8edf5; overflow: hidden;
+            background: #dde7e3; overflow: hidden;
         }
         .progress-fill {
             height: 100%; border-radius: 999px;
@@ -139,7 +139,7 @@
         .tile .icon {
             width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0;
             display: grid; place-items: center; font-size: 1.1rem;
-            background: #eaf2ff; color: var(--tk-blue);
+            background: #e6f4f1; color: var(--tk-blue);
         }
         .tile .t-k { font-size: .72rem; color: var(--tk-muted); font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
         .tile .t-v { font-size: .92rem; font-weight: 700; color: var(--tk-navy); word-break: break-word; }
@@ -175,12 +175,12 @@
         .tl-item.done .tl-dot { border-color: var(--tk-green); background: var(--tk-green); }
         .tl-item.active .tl-dot {
             border-color: var(--tk-blue); background: var(--tk-blue);
-            box-shadow: 0 0 0 5px rgba(26,115,232,.18);
+            box-shadow: 0 0 0 5px rgba(15,118,110,.18);
             animation: pulse 1.6s infinite;
         }
         @keyframes pulse {
-            0%,100% { box-shadow: 0 0 0 4px rgba(26,115,232,.18); }
-            50% { box-shadow: 0 0 0 8px rgba(26,115,232,.08); }
+            0%,100% { box-shadow: 0 0 0 4px rgba(15,118,110,.18); }
+            50% { box-shadow: 0 0 0 8px rgba(15,118,110,.08); }
         }
         .tl-title { font-weight: 700; font-size: .92rem; color: var(--tk-navy); }
         .tl-item.pending-step .tl-title { color: var(--tk-muted); font-weight: 600; }
@@ -230,6 +230,10 @@
         .btn-solid:hover { filter: brightness(1.08); color: #fff; }
         .bottom-note { text-align: center; color: var(--tk-muted); font-size: .8rem; padding: 18px 0 26px; }
         .bottom-note a { color: var(--tk-blue); text-decoration: none; font-weight: 600; }
+        @media (prefers-reduced-motion: reduce) {
+            .tl-item.active .tl-dot { animation: none; }
+            * { scroll-behavior: auto !important; }
+        }
         @media (max-width: 575px) {
             .tk-hero h1 { font-size: 1.3rem; }
             .info-row { flex-direction: column; gap: 2px; }

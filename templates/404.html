@@ -1,19 +1,11 @@
-<!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>404 – Page Not Found</title>
-    <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
-</head>
-<body class="bg-light">
-    <div class="container min-vh-100 d-flex align-items-center justify-content-center">
-        <div class="text-center">
-            <div class="display-1 fw-bold text-secondary">404</div>
-            <h3 class="mt-3">Page Not Found</h3>
-            <p class="text-muted">The page you're looking for doesn't exist or has moved.</p>
-            <a href="/" class="btn btn-primary mt-3">← Back to Home</a>
-        </div>
-    </div>
-</body>
-</html>
+{% extends "error_base.html" %}
+{% block title %}404 – Page Not Found{% endblock %}
+{% block error_accent %}#0f766e{% endblock %}
+{% block error_code %}404{% endblock %}
+{% block error_label %}404{% endblock %}
+{% block heading %}Page Not Found{% endblock %}
+{% block message %}The page you're looking for doesn't exist or may have moved. Let's get you back on track.{% endblock %}
+{% block actions %}
+    <a class="error-btn error-btn-primary" href="/">Back to Home</a>
+    <a class="error-btn error-btn-secondary" href="/book-repair/">Book a Repair</a>
+{% endblock %}

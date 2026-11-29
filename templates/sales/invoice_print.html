@@ -8,29 +8,29 @@
     @page { size: A4; margin: 10mm; }
     @media print { body { font-size: 10pt; margin: 0; } .no-print { display: none !important; } }
     body { font-family: Arial, sans-serif; color: #333; margin: 0 auto; max-width: 900px; padding: 15px; background: #fff; }
-    .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-bottom: 12px; }
+    .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0f766e; padding-bottom: 8px; margin-bottom: 12px; }
     .company-logo { max-height: 50px; margin-bottom: 4px; }
     .company-name { font-size: 16pt; font-weight: bold; color: #1a1a2e; margin: 0 0 4px 0; }
     .company-details { font-size: 8pt; color: #555; }
-    .doc-title { font-size: 14pt; font-weight: bold; color: #0d6efd; text-align: right; margin: 0; }
+    .doc-title { font-size: 14pt; font-weight: bold; color: #0f766e; text-align: right; margin: 0; }
     .doc-info { font-size: 9pt; text-align: right; margin-top: 4px; }
     .doc-info .badge { padding: 3px 10px; border-radius: 12px; font-size: 8pt; font-weight: 600; }
     .badge-paid { background: #d4edda; color: #155724; }
     .badge-partial { background: #fff3cd; color: #856404; }
     .badge-unpaid { background: #f8d7da; color: #721c24; }
     .parties { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
-    .party-box { padding: 10px; background: #f8f9fa; border-left: 3px solid #0d6efd; border-radius: 3px; }
+    .party-box { padding: 10px; background: #f8f9fa; border-left: 3px solid #0f766e; border-radius: 3px; }
     .party-box .label { font-size: 8pt; text-transform: uppercase; color: #666; letter-spacing: 0.5px; margin-bottom: 3px; }
     .party-box .name { font-weight: bold; font-size: 11pt; }
     .party-box .details { font-size: 9pt; color: #555; margin-top: 2px; }
     table { width: 100%; border-collapse: collapse; font-size: 9.5pt; margin-top: 8px; }
     th, td { border: 1px solid #ddd; padding: 5px 8px; }
-    th { background: #1F4E78; color: #fff; font-size: 9pt; text-align: left; }
+    th { background: #0f766e; color: #fff; font-size: 9pt; text-align: left; }
     .text-end { text-align: right; }
     .text-center { text-align: center; }
     tfoot td { background: #f8f9fa; }
     .total-row td { font-weight: bold; }
-    .grand-total td { font-size: 12pt; font-weight: bold; background: #e7f1ff; border-top: 2px solid #0d6efd; color: #0d6efd; }
+    .grand-total td { font-size: 12pt; font-weight: bold; background: #e6f4f1; border-top: 2px solid #0f766e; color: #0f766e; }
     .gst-breakup { display: flex; justify-content: flex-end; gap: 20px; padding: 6px 12px; background: #f8f9fa; border-radius: 4px; font-size: 9pt; margin-top: 4px; }
     .gst-breakup .item { display: flex; gap: 6px; }
     .gst-breakup .label { color: #666; }
@@ -40,7 +40,7 @@
     .footer .signature-block { text-align: center; }
     .footer .signature-line { border-top: 1px solid #333; width: 180px; margin: 4px auto; }
     .btn { padding: 6px 16px; border: none; border-radius: 4px; font-size: 11pt; cursor: pointer; text-decoration: none; display: inline-block; margin: 0 4px; }
-    .btn-primary { background: #0d6efd; color: #fff; }
+    .btn-primary { background: #0f766e; color: #fff; }
     .btn-secondary { background: #6c757d; color: #fff; }
 </style>
 </head>
@@ -172,11 +172,11 @@
         </tr>
         {% if adv > 0 %}
         <tr class="total-row">
-            <td colspan="{{ invoice.is_tax_invoice|yesno:'6,4' }}" class="text-end" style="color: #0d6efd;">Advance Applied</td>
-            <td class="text-end" style="color: #0d6efd;">₹{{ adv|rupee }}</td>
+            <td colspan="{{ invoice.is_tax_invoice|yesno:'6,4' }}" class="text-end" style="color: #0f766e;">Advance Applied</td>
+            <td class="text-end" style="color: #0f766e;">₹{{ adv|rupee }}</td>
         </tr>
         {% endif %}
-        <tr class="total-row" style="background:#eef6ff;">
+        <tr class="total-row" style="background:#ecfdf5;">
             <td colspan="{{ invoice.is_tax_invoice|yesno:'6,4' }}" class="text-end"><strong>Total Settled</strong> <span style="font-weight:normal;color:#555;font-size:8.5pt;">(Received + Advance + Waiver)</span></td>
             <td class="text-end"><strong>₹{{ invoice.paid_amount|rupee }}</strong></td>
         </tr>

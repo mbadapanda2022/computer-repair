@@ -180,6 +180,7 @@ def manage_blog(request):
     page_obj = _staff_page_obj(request)
     return render(request, 'blog/manage_blog.html', {
         'page_obj': page_obj,
+        'editor_form': BlogPostForm(),
         **_common_context(),
     })
 

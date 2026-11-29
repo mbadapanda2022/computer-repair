@@ -20,13 +20,13 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    border-bottom: 2px solid #1F4E78;
+    border-bottom: 2px solid #0f766e;
     padding-bottom: 8px;
     margin-bottom: 12px;
   }
-  .company-name { font-size: 18px; font-weight: bold; color: #1F4E78; margin: 0; }
+  .company-name { font-size: 18px; font-weight: bold; color: #0f766e; margin: 0; }
   .company-info { font-size: 9px; color: #555; margin-top: 3px; }
-  .doc-title { font-size: 15px; font-weight: bold; margin: 0; text-align: right; color: #1F4E78; }
+  .doc-title { font-size: 15px; font-weight: bold; margin: 0; text-align: right; color: #0f766e; }
   .party-info { font-size: 10px; margin-top: 4px; text-align: right; }
 
   /* Snapshot cards */
@@ -38,10 +38,10 @@
     border-left-width: 4px;
     border-radius: 4px;
   }
-  .snapshot-card.opening  { border-left-color: #0d6efd; background: #e7f1ff; }
+  .snapshot-card.opening  { border-left-color: #0f766e; background: #e6f4f1; }
   .snapshot-card.billed   { border-left-color: #198754; background: #d4edda; }
   .snapshot-card.received { border-left-color: #dc3545; background: #f8d7da; }
-  .snapshot-card.closing  { border-left-color: #0d6efd; background: #e7f1ff; }
+  .snapshot-card.closing  { border-left-color: #0f766e; background: #e6f4f1; }
   .snapshot-label {
     font-size: 8.5px;
     color: #666;
@@ -59,7 +59,7 @@
     vertical-align: top;
   }
   thead th {
-    background: #1F4E78;
+    background: #0f766e;
     color: #fff;
     text-align: center;
     font-size: 9px;
@@ -91,7 +91,7 @@
     padding: 6px 16px;
     font-size: 12px;
     cursor: pointer;
-    background: #1F4E78;
+    background: #0f766e;
     color: #fff;
     border: none;
     border-radius: 4px;
@@ -225,7 +225,7 @@
                   ADJUST
               </span>
           {% elif 'Advance' in row.description %}
-              <span style="background:#cfe2ff; padding:1px 6px; border-radius:8px; font-size:8px; margin-left:4px; color:#084298;">
+              <span style="background:#e6f4f1; padding:1px 6px; border-radius:8px; font-size:8px; margin-left:4px; color:#115e59;">
                   ADV
               </span>
           {% endif %}

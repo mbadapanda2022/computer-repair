@@ -42,7 +42,7 @@
                     <i class="bi bi-graph-up me-2 text-primary"></i>Invoice & Payment Trend
                 </div>
                 <div class="card-body">
-                    <canvas id="invoiceChart" height="280"></canvas>
+                    <canvas id="invoiceChart" height="280" role="img" aria-label="Invoice and payment trend">Invoice and payment trend chart.</canvas>
                 </div>
             </div>
         </div>
@@ -52,7 +52,7 @@
                     <i class="bi bi-pie-chart me-2 text-success"></i>Invoice Status
                 </div>
                 <div class="card-body">
-                    <canvas id="statusChart" height="280"></canvas>
+                    <canvas id="statusChart" height="280" role="img" aria-label="Invoice status summary">Invoice status summary chart.</canvas>
                 </div>
             </div>
         </div>
@@ -65,7 +65,7 @@
                     <i class="bi bi-tools me-2 text-warning"></i>Repair Status
                 </div>
                 <div class="card-body">
-                    <canvas id="repairStatusChart" height="200"></canvas>
+                    <canvas id="repairStatusChart" height="200" role="img" aria-label="Repair status summary">Repair status summary chart.</canvas>
                 </div>
             </div>
         </div>
@@ -185,6 +185,7 @@
 {% endblock %}
 
 {% block extra_js %}
+<script src="{% static 'chart.js/chart.umd.js' %}"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function() {
         const chartUrl = "{% url 'customer:customer_dashboard_stats_json' %}";
@@ -219,8 +220,8 @@
                                 {
                                     label: 'Invoices',
                                     data: data.invoices.length ? data.invoices : [0],
-                                    borderColor: '#0d6efd',
-                                    backgroundColor: 'rgba(13,110,253,0.1)',
+                                    borderColor: '#0f766e',
+                                    backgroundColor: 'rgba(15,118,110,0.1)',
                                     fill: true,
                                     tension: 0.4
                                 },
@@ -296,7 +297,7 @@
                         window.repairStatusChartInstance.destroy();
                     }
                     if (data.repair_status_labels.length > 0) {
-                        const colors = ['#ffc107', '#6c757d', '#17a2b8', '#ffc107', '#007bff', '#28a745', '#dc3545'];
+                        const colors = ['#f59e0b', '#52666b', '#0d9488', '#b45309', '#0f766e', '#15803d', '#dc3545'];
                         window.repairStatusChartInstance = new Chart(ctx3, {
                             type: 'bar',
                             data: {

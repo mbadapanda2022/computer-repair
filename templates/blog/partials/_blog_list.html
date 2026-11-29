@@ -6,9 +6,9 @@
     <div class="col-md-6 col-lg-4">
         <article class="card h-100 blog-post-card border-0 shadow-sm">
             {% if post.cover_image %}
-            <img src="{{ post.cover_image.url }}" alt="{{ post.title }}" class="card-img-top">
+            <img src="{{ post.cover_image.url }}" alt="{{ post.title }}" class="card-img-top" loading="lazy" decoding="async" width="640" height="360">
             {% else %}
-            <img src="{% static 'images/blog-placeholder.png' %}" alt="{{ post.title }}" class="card-img-top">
+            <img src="{% static 'images/blog-placeholder.png' %}" alt="{{ post.title }}" class="card-img-top" loading="lazy" decoding="async" width="640" height="360">
             {% endif %}
             <div class="card-body d-flex flex-column h-100">
                 {% if post.category %}
